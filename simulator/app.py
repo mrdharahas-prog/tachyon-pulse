@@ -3,6 +3,7 @@ import os
 import time
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
+from simulator.blockers import router as blockers_router
 
 _LEAK_STORE: list[bytearray] = []
 
@@ -15,6 +16,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="TachyonPulse Target Workload Simulator", lifespan=lifespan)
+app.include_router(blockers_router)
 
 
 @app.get("/health")
