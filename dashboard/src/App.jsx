@@ -10,7 +10,7 @@ export default function App() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch("/sample.json")
+    fetch("/block.json")
       .then((res) => {
         if (!res.ok) throw new Error(`Failed to load sample.json (${res.status})`);
         return res.json();
