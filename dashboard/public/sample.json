@@ -1,0 +1,33 @@
+{
+  "name": "root",
+  "value": 100,
+  "children": [
+    {
+      "name": "uvicorn.run",
+      "value": 100,
+      "children": [
+        {
+          "name": "block_endpoint (/block)",
+          "value": 77,
+          "children": [
+            {
+              "name": "parse_big_json",
+              "value": 77,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "health_endpoint (/health)",
+          "value": 13,
+          "children": []
+        },
+        {
+          "name": "async_fanout (/async/fanout)",
+          "value": 10,
+          "children": []
+        }
+      ]
+    }
+  ]
+}
