@@ -7,8 +7,6 @@ from simulator.blockers import router as blockers_router
 # If the variable in async_tasks.py is named `router`:
 from simulator.async_tasks import router as async_router
 
-# (Or if it is already named `async_router`:)
-from simulator.async_tasks import async_router
 
 _LEAK_STORE: list[bytearray] = []
 
