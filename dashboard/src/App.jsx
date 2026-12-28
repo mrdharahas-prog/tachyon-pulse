@@ -35,8 +35,8 @@ export default function App() {
   return (
     <div style={{ padding: "24px", fontFamily: "system-ui, sans-serif" }}>
       <h1>TachyonPulse — Flamegraph UI</h1>
-      <p style={{ color: "#666" }}>
-        Hover over any frame to inspect function name and sample share. Click to zoom in.
+      <p style={{ color: "#8b949e", marginTop: "-10px" }}>
+        Loaded capture: <code>block.json</code> — Hover over any frame to inspect function name and sample share. Click to zoom in.
       </p>
       {error && <p style={{ color: "crimson" }}>{error}</p>}
       <div ref={chartRef} style={{ width: "100%", marginTop: "16px" }} />
