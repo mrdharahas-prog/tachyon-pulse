@@ -163,3 +163,9 @@ Requires Python 3.15. The profiler and the target application must use the same 
    ```
 
 **Week 1 Status:** The integrated Week 1 prototype is verified: the blocking endpoint blocks the event loop (PASS), and our CLI captured stack samples that name the blocking function. Async-aware capture and capture verification are still in progress.
+## Capture Verification
+Run the verification script after generating captures with the CLI:
+``powershell
+python profiler/cli.py dump <PID> > captures\dump_<PID>.txt
+python profiler/verify_capture.py
+``
