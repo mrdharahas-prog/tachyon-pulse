@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from simulator.blockers import router as blockers_router
 # If the variable in async_tasks.py is named `router`:
 from simulator.async_tasks import router as async_router
+from simulator.hidden import router as hidden_router
 
 _LEAK_STORE: list[bytearray] = []
 
@@ -20,6 +21,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="TachyonPulse Target Workload Simulator", lifespan=lifespan)
 app.include_router(blockers_router)
 app.include_router(async_router)
+app.include_router(hidden_router)
 
 
 @app.get("/health")
