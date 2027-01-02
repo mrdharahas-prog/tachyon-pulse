@@ -1,0 +1,13 @@
+Overhead Audit - Baseline Results
+Date: 02-01-2027
+Application: FastAPI
+PID: 15852
+Clients: 8
+Runs: 5
+Run 1: 389.6 requests/s
+Run 2: 614.3 requests/s
+Run 3: 609.8 requests/s
+Run 4: 657.9 requests/s
+Run 5: 712.5 requests/s
+Baseline Median: 614.3 requests/s
+Total Errors: 0
