@@ -1,0 +1,17 @@
+Overhead Audit - Profiled Results
+Date: 02-01-2027
+Application: FastAPI
+PID: 15852
+Clients: 8
+Runs: 5
+Run 1: 564.2 requests/s
+Run 2: 487.3 requests/s
+Run 3: 649.0 requests/s
+Run 4: 679.5 requests/s
+Run 5: 714.6 requests/s
+Profiled Median: 649.0 requests/s
+Baseline Median: 614.3 requests/s
+Throughput Change: 5.65% improvement
+Total Errors: 0
+Result: Under 2% drop target
+Capture: captures/overhead.txt
